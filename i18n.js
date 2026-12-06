@@ -202,7 +202,20 @@
  "Please write a message.": "Veuillez écrire un message.",
  "Please fix the highlighted fields.": "Veuillez corriger les champs en surbrillance.",
  "Message sent — thank you, I'll get back to you soon.": "Message envoyé — merci, je vous répondrai bientôt.",
- "Something went wrong. Please try again or email me directly.": "Un problème est survenu. Veuillez réessayer ou m'écrire directement par e-mail."
+ "Something went wrong. Please try again or email me directly.": "Un problème est survenu. Veuillez réessayer ou m'écrire directement par e-mail.",
+ "Nov 2026 – Present · Remote": "nov. 2026 – présent · À distance",
+ "CRESTIF SARL — R&D and Digital Solutions Intern": "CRESTIF SARL — Stagiaire R&D et solutions numériques",
+ "Internship in the R&D team of CRESTIF SARL, working remotely from Nairobi. Under the supervision of": "Stage au sein de l'équipe R&D de CRESTIF SARL, en télétravail depuis Nairobi. Sous la supervision de",
+ ", Managing Partner & R&D Director.": ", associé gérant et directeur R&D.",
+ "Client data": "Données clients",
+ "Helping the team collect, clean and analyse client data.": "J'aide l'équipe à collecter, nettoyer et analyser les données des clients.",
+ "Automation and AI tools": "Outils d'automatisation et d'IA",
+ "Taking part in the creation and testing of small automation and artificial intelligence tools.": "Participation à la création et aux tests de petits outils d'automatisation ou d'intelligence artificielle.",
+ "Digital solutions": "Solutions numériques",
+ "Supporting the development of digital solutions: apps, platforms and management tools.": "Appui au développement de solutions numériques : applications, plateformes et outils de gestion.",
+ "R&D research and testing": "Recherche et tests R&D",
+ "Carrying out research and tests, under supervision, for the company's R&D projects.": "Réalisation de recherches et de tests, sous supervision, pour les projets R&D de l'entreprise.",
+ "Data analysis, automation and AI tools, and digital solutions in a remote R&D team (Nov 2026 – present)": "Analyse de données, outils d'automatisation et d'IA, et solutions numériques au sein d'une équipe R&D à distance (nov. 2026 – présent)"
 };
 
   var RULES = [

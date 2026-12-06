@@ -434,3 +434,7 @@ main > section.reveal.in-view {
   flex-shrink: 0;
   display: block;
 }
+
+/* Links inside paragraphs on dark sections (readable contrast) */
+.section-dark p a:not(.cta) { color: #9db4d6; }
+.section-dark p a:not(.cta):hover { color: var(--paper); }
