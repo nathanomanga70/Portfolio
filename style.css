@@ -399,3 +399,29 @@ main > section.reveal.in-view {
     transition: none;
   }
 }
+
+/* Language switcher (EN | FR), injected by i18n.js */
+.lang-switch {
+  display: inline-flex;
+  margin-left: 14px;
+  border: 1px solid var(--line-on-dark);
+  border-radius: 4px;
+  overflow: hidden;
+  vertical-align: middle;
+}
+.lang-switch button {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  letter-spacing: 1px;
+  padding: 6px 10px;
+  color: #aaa;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+.lang-switch button + button { border-left: 1px solid var(--line-on-dark); }
+.lang-switch button:hover { color: var(--paper); }
+.lang-switch button[aria-pressed="true"] { background: var(--paper); color: var(--ink); }
+@media (max-width: 720px) {
+  .lang-switch { margin: 14px 0 0; align-self: flex-start; }
+}
