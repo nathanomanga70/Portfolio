@@ -425,3 +425,12 @@ main > section.reveal.in-view {
 @media (max-width: 720px) {
   .lang-switch { margin: 14px 0 0; align-self: flex-start; }
 }
+
+/* Header logo (same artwork as the favicon) */
+.logo-img {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  flex-shrink: 0;
+  display: block;
+}
