@@ -223,7 +223,8 @@
  "Jul – Sep 2026": "juil. – sept. 2026",
  "From July to September 2026, I worked as a General AI Fluency Intern at FlyRank, applying AI tools to real aviation dispatch tasks under a structured weekly assignment series. The work was deliberately hands-on: each assignment produced a working artifact, not a slide about AI.": "De juillet à septembre 2026, j'ai travaillé comme stagiaire General AI Fluency chez FlyRank, en appliquant des outils d'IA à de vraies tâches de dispatch aérien dans le cadre d'une série d'exercices hebdomadaires structurée. Le travail était volontairement pratique : chaque exercice produisait un livrable concret, pas une diapositive sur l'IA.",
  "Portfolio of Nathan Omanga Ndjekondo — R&D and digital solutions internship at CRESTIF SARL, plus General AI Fluency internship work at FlyRank including an AI-Powered NOTAM/METAR/TAF Briefing Assistant.": "Portfolio de Nathan Omanga Ndjekondo — stage R&D et solutions numériques chez CRESTIF SARL, et travaux du stage General AI Fluency chez FlyRank, dont un assistant de briefing NOTAM/METAR/TAF propulsé par l'IA.",
- "R&D and digital solutions internship at CRESTIF SARL, plus General AI Fluency internship work at FlyRank.": "Stage R&D et solutions numériques chez CRESTIF SARL, et travaux du stage General AI Fluency chez FlyRank."
+ "R&D and digital solutions internship at CRESTIF SARL, plus General AI Fluency internship work at FlyRank.": "Stage R&D et solutions numériques chez CRESTIF SARL, et travaux du stage General AI Fluency chez FlyRank.",
+ "Internships in 2026": "Stages en 2026"
 };
 
   var RULES = [
